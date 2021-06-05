@@ -1,0 +1,87 @@
+## This is the page for the `Commands` 
+### Here you can find any command of this plugin, including a description for parameters and a short description this command is supposed to do. 
+_**If anything is unclear please let me know!**_
+***
+
+### The default command is `/spectate`. You can always replace the `/spectate` by `/spec`!
+
+Note: Parameters in Brackets `[]` are optional, Parameters in Chevrons `<>` are required!
+
+* [`/spectate [Player]`](https://github.com/CuzIm1Tigaaa/Spectate/wiki/Commands#spectate-player)
+* [`/spectatecycle <start|stop > <interval>`](https://github.com/CuzIm1Tigaaa/Spectate/wiki/Commands#spectatecycle-startstop-)
+* [`/spectatehere`](https://github.com/CuzIm1Tigaaa/Spectate/wiki/Commands#spectatehere)
+* [`/spectatelist`](https://github.com/CuzIm1Tigaaa/Spectate/wiki/Commands#spectatelist)
+* [`/spectatereload`](https://github.com/CuzIm1Tigaaa/Spectate/wiki/Commands#spectatereload)
+* [`/unspectate [Player] [true|false]`](https://github.com/CuzIm1Tigaaa/Spectate/wiki/Commands#unspectate)
+
+***
+
+### /spectate [Player]
+**Description:**<br/>This command allows you to enter or leave spectator mode.
+
+#### Parameters: 
+  - `[Player]` » spectate a specific player and join his view
+
+#### Aliases: 
+  - `/spec [Player]`
+
+#### Permissions:
+  - [`spectator.commands.spectate`](https://github.com/CuzIm1Tigaaa/Spectate/wiki/Permissions#spectatorcommands)
+  - [`spectator.commands.spectateothers`](https://github.com/CuzIm1Tigaaa/Spectate/wiki/Permissions#spectatorcommands)
+---
+### /spectatecycle <start|stop> <interval>
+**Description:**<br/>This command allows you to cycle through all players
+
+#### Parameters:
+  - `<start|stop>` » start a new or stop your current cycle
+  - `<interval>` » Only used for the `start` parameter, the interval to switch between players during cycle
+
+#### Aliases: 
+  - `/speccycle <start|stop> <interval>`
+
+#### Permissions:
+  - [`spectator.commands.spectatecycle`](https://github.com/CuzIm1Tigaaa/Spectate/wiki/Permissions#spectatorcommands)
+---
+### /spectatehere
+**Description:**<br/>This command allows you to enter or leave spectator mode *at your current position*
+
+#### Parameters: /
+
+#### Aliases: 
+  - `/spechere`
+  - `/spech`
+
+#### Permissions:
+  - [`spectator.commands.spectatehere`](https://github.com/CuzIm1Tigaaa/Spectate/wiki/Permissions#spectatorcommands)
+---
+### /spectatelist
+**Description:**<br/>This command will list all active spectators. 
+- Parameters: /
+- Aliases: 
+  - `/speclist`
+- Permissions:
+  - [`spectator.commands.spectatelist`](https://github.com/CuzIm1Tigaaa/Spectate/wiki/Permissions#spectatorcommands)
+---
+### /spectatereload
+**Description:**<br/>This command will reload the config.yml. 
+
+#### Parameters: /
+
+#### Aliases: 
+  - `/specreload`
+  - `/specrl`
+#### Permissions:
+  - [`spectator.commands.spectatereload`](https://github.com/CuzIm1Tigaaa/Spectate/wiki/Permissions#spectatorcommands)
+---
+### /unspectate [Player] [true|false]
+**Description:**<br/>This command lets specific/all spectators leave spectator-mode
+
+#### Parameters:
+  - `[Player]` » unspectate a specific player, if missing it's meant for all active spectators!
+  - `[true|false]` » When unspectating a specific player, you can decide if he should unspectate at his current or saved location
+
+#### Aliases: 
+  - `/unspec`
+
+#### Permissions:
+  - [`spectator.commands.unspectate`](https://github.com/CuzIm1Tigaaa/Spectate/wiki/Permissions#spectatorcommands)
