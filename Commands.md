@@ -12,7 +12,7 @@ Note: Parameters in Brackets `[]` are optional, Parameters in Chevrons `<>` are 
 * [`/spectatehere`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatehere)
 * [`/spectatelist`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatelist)
 * [`/spectatereload`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatereload)
-* [`/unspectate [Player] [true|false]`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#unspectate)
+* [`/unspectate [Player] [true|false]`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#unspectate-player-truefalse)
 
 ***
 
