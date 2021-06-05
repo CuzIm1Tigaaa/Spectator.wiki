@@ -7,9 +7,9 @@ _**If anything is unclear please let me know!**_
 **Description:**<br/>This permission grants access to **all** permissions of this plugin
 
 **Children:**
-  - [`spectator.commands.*`](https://github.com/CuzIm1Tigaaa/Spectate/wiki/Permissions#spectatorcommands)
-  - [`spectator.bypass.*`](https://github.com/CuzIm1Tigaaa/Spectate/wiki/Permissions#spectatorbypass)
-  - [`spectator.utils.*`](https://github.com/CuzIm1Tigaaa/Spectate/wiki/Permissions#spectatorutils)
+  - [`spectator.commands.*`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Permissions#spectatorcommands)
+  - [`spectator.bypass.*`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Permissions#spectatorbypass)
+  - [`spectator.utils.*`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Permissions#spectatorutils)
 ---
 #### `spectator.commands.*`
 **Description:**<br/>This permission grants access to **all** commands of this plugin
@@ -19,21 +19,21 @@ _**If anything is unclear please let me know!**_
   - **Description**<br/>This permission grants access to following permissions
   - **Children**
     - `spectator.commands.spectatereload` 
-      - Allows a Player to use the [`/specreload`](https://github.com/CuzIm1Tigaaa/Spectate/wiki/Commands#spectatereload) Command
+      - Allows a Player to use the [`/specreload`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatereload) Command
     - `spectator.commands.unspectate` 
-      - Allows a Player to use the [`/unspec`](https://github.com/CuzIm1Tigaaa/Spectate/wiki/Commands#unspectate) Command
+      - Allows a Player to use the [`/unspec`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#unspectate) Command
 - `spectator.commands.spectate` 
-   - Allows a Player to use the [`/spec`](https://github.com/CuzIm1Tigaaa/Spectate/wiki/Commands#spectate-player) Command
+   - Allows a Player to use the [`/spec`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectate-player) Command
 - `spectator.commands.spectateothers` 
-   - Allows a Player to use the [`/spec [Player]`](https://github.com/CuzIm1Tigaaa/Spectate/wiki/Commands#spectate-player) Command
+   - Allows a Player to use the [`/spec [Player]`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectate-player) Command
 - `spectator.commands.spectatecycle.default` 
-   - Allows a Player to use the [`/speccycle`](https://github.com/CuzIm1Tigaaa/Spectate/wiki/Commands#spectatecycle-startstop-) Command
+   - Allows a Player to use the [`/speccycle`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatecycle-startstop-) Command
 - `spectator.commands.spectatecycle.only` 
-   - Allows a Player to use **only** the [`/speccycle`](https://github.com/CuzIm1Tigaaa/Spectate/wiki/Commands#spectatecycle-startstop-) Command, unless there are other permissions set
+   - Allows a Player to use **only** the [`/speccycle`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatecycle-startstop-) Command, unless there are other permissions set
 - `spectator.commands.spectatehere` 
-   - Allows a Player to use the [`/spechere`](https://github.com/CuzIm1Tigaaa/Spectate/wiki/Commands#spectatehere)
+   - Allows a Player to use the [`/spechere`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatehere)
 - `spectator.commands.spectatelist` 
-   - Allows a Player to use the [`/speclist`](https://github.com/CuzIm1Tigaaa/Spectate/wiki/Commands#spectatelist)
+   - Allows a Player to use the [`/speclist`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatelist)
 
 ---
 #### `spectator.bypass.*`
