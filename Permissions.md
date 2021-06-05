@@ -1,0 +1,57 @@
+## This is the page for the `Permissions` 
+### Here you can find all permission-nodes of this plugin, including a description for parameters and a short description what this permission allows a player to do 
+_**If anything is unclear please let me know!**_
+***
+
+#### `spectator.*`
+**Description:**<br/>This permission grants access to **all** permissions of this plugin
+
+**Children:**
+  - [`spectator.commands.*`](https://github.com/CuzIm1Tigaaa/Spectate/wiki/Permissions#spectatorcommands)
+  - [`spectator.bypass.*`](https://github.com/CuzIm1Tigaaa/Spectate/wiki/Permissions#spectatorbypass)
+  - [`spectator.utils.*`](https://github.com/CuzIm1Tigaaa/Spectate/wiki/Permissions#spectatorutils)
+---
+#### `spectator.commands.*`
+**Description:**<br/>This permission grants access to **all** commands of this plugin
+
+**Children:**
+- `spectator.commands.admin`
+  - **Description**<br/>This permission grants access to following permissions
+  - **Children**
+    - `spectator.commands.spectatereload` 
+      - Allows a Player to use the [`/specreload`](https://github.com/CuzIm1Tigaaa/Spectate/wiki/Commands#spectatereload) Command
+    - `spectator.commands.unspectate` 
+      - Allows a Player to use the [`/unspec`](https://github.com/CuzIm1Tigaaa/Spectate/wiki/Commands#unspectate) Command
+- `spectator.commands.spectate` 
+   - Allows a Player to use the [`/spec`](https://github.com/CuzIm1Tigaaa/Spectate/wiki/Commands#spectate-player) Command
+- `spectator.commands.spectateothers` 
+   - Allows a Player to use the [`/spec [Player]`](https://github.com/CuzIm1Tigaaa/Spectate/wiki/Commands#spectate-player) Command
+- `spectator.commands.spectatecycle.default` 
+   - Allows a Player to use the [`/speccycle`](https://github.com/CuzIm1Tigaaa/Spectate/wiki/Commands#spectatecycle-startstop-) Command
+- `spectator.commands.spectatecycle.only` 
+   - Allows a Player to use **only** the [`/speccycle`](https://github.com/CuzIm1Tigaaa/Spectate/wiki/Commands#spectatecycle-startstop-) Command, unless there are other permissions set
+- `spectator.commands.spectatehere` 
+   - Allows a Player to use the [`/spechere`](https://github.com/CuzIm1Tigaaa/Spectate/wiki/Commands#spectatehere)
+- `spectator.commands.spectatelist` 
+   - Allows a Player to use the [`/speclist`](https://github.com/CuzIm1Tigaaa/Spectate/wiki/Commands#spectatelist)
+
+---
+#### `spectator.bypass.*`
+**Description:**<br/>This permission grants access to **all** bypass permissions of this plugin
+
+**Children:**
+- `spectator.bypass.tablist`
+  - Allows a Player to see hidden players in Spigot Tablist
+- `spectator.bypass.spectated`
+  - Allows a Player not to get spectated by other spectators (Exception: next permission!)
+- `spectator.bypass.spectateall`
+  - Allows a Player to spectate players with previous permission
+---
+#### `spectator.utils.*`
+**Description:**<br/>This permission grants access to **all** utility permissions of this plugin
+
+**Children:**
+- `spectator.utils.mirrorinventory`
+  - Allows a Player to see the Inventory of other Players during spectating
+- `spectator.utils.hidetab`
+  - Allows a Player to be hidden in the Spigot Tablist
