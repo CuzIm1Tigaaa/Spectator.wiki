@@ -7,12 +7,12 @@ _**If anything is unclear please let me know!**_
 
 Note: Parameters in Brackets `[]` are optional, Parameters in Chevrons `<>` are required!
 
-* [`/spectate [Player]`](https://github.com/CuzIm1Tigaaa/Spectate/wiki/Commands#spectate-player)
-* [`/spectatecycle <start|stop > <interval>`](https://github.com/CuzIm1Tigaaa/Spectate/wiki/Commands#spectatecycle-startstop-)
-* [`/spectatehere`](https://github.com/CuzIm1Tigaaa/Spectate/wiki/Commands#spectatehere)
-* [`/spectatelist`](https://github.com/CuzIm1Tigaaa/Spectate/wiki/Commands#spectatelist)
-* [`/spectatereload`](https://github.com/CuzIm1Tigaaa/Spectate/wiki/Commands#spectatereload)
-* [`/unspectate [Player] [true|false]`](https://github.com/CuzIm1Tigaaa/Spectate/wiki/Commands#unspectate)
+* [`/spectate [Player]`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectate-player)
+* [`/spectatecycle <start|stop > <interval>`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatecycle-startstop-)
+* [`/spectatehere`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatehere)
+* [`/spectatelist`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatelist)
+* [`/spectatereload`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatereload)
+* [`/unspectate [Player] [true|false]`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#unspectate)
 
 ***
 
@@ -26,8 +26,8 @@ Note: Parameters in Brackets `[]` are optional, Parameters in Chevrons `<>` are 
   - `/spec [Player]`
 
 #### Permissions:
-  - [`spectator.commands.spectate`](https://github.com/CuzIm1Tigaaa/Spectate/wiki/Permissions#spectatorcommands)
-  - [`spectator.commands.spectateothers`](https://github.com/CuzIm1Tigaaa/Spectate/wiki/Permissions#spectatorcommands)
+  - [`spectator.commands.spectate`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Permissions#spectatorcommands)
+  - [`spectator.commands.spectateothers`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Permissions#spectatorcommands)
 ---
 ### /spectatecycle <start|stop> <interval>
 **Description:**<br/>This command allows you to cycle through all players
@@ -40,7 +40,7 @@ Note: Parameters in Brackets `[]` are optional, Parameters in Chevrons `<>` are 
   - `/speccycle <start|stop> <interval>`
 
 #### Permissions:
-  - [`spectator.commands.spectatecycle`](https://github.com/CuzIm1Tigaaa/Spectate/wiki/Permissions#spectatorcommands)
+  - [`spectator.commands.spectatecycle`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Permissions#spectatorcommands)
 ---
 ### /spectatehere
 **Description:**<br/>This command allows you to enter or leave spectator mode *at your current position*
@@ -52,7 +52,7 @@ Note: Parameters in Brackets `[]` are optional, Parameters in Chevrons `<>` are 
   - `/spech`
 
 #### Permissions:
-  - [`spectator.commands.spectatehere`](https://github.com/CuzIm1Tigaaa/Spectate/wiki/Permissions#spectatorcommands)
+  - [`spectator.commands.spectatehere`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Permissions#spectatorcommands)
 ---
 ### /spectatelist
 **Description:**<br/>This command will list all active spectators. 
@@ -60,7 +60,7 @@ Note: Parameters in Brackets `[]` are optional, Parameters in Chevrons `<>` are 
 - Aliases: 
   - `/speclist`
 - Permissions:
-  - [`spectator.commands.spectatelist`](https://github.com/CuzIm1Tigaaa/Spectate/wiki/Permissions#spectatorcommands)
+  - [`spectator.commands.spectatelist`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Permissions#spectatorcommands)
 ---
 ### /spectatereload
 **Description:**<br/>This command will reload the config.yml. 
@@ -71,7 +71,7 @@ Note: Parameters in Brackets `[]` are optional, Parameters in Chevrons `<>` are 
   - `/specreload`
   - `/specrl`
 #### Permissions:
-  - [`spectator.commands.spectatereload`](https://github.com/CuzIm1Tigaaa/Spectate/wiki/Permissions#spectatorcommands)
+  - [`spectator.commands.spectatereload`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Permissions#spectatorcommands)
 ---
 ### /unspectate [Player] [true|false]
 **Description:**<br/>This command lets specific/all spectators leave spectator-mode
@@ -84,4 +84,4 @@ Note: Parameters in Brackets `[]` are optional, Parameters in Chevrons `<>` are 
   - `/unspec`
 
 #### Permissions:
-  - [`spectator.commands.unspectate`](https://github.com/CuzIm1Tigaaa/Spectate/wiki/Permissions#spectatorcommands)
+  - [`spectator.commands.unspectate`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Permissions#spectatorcommands)
