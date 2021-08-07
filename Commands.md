@@ -8,8 +8,8 @@ _**If anything is unclear please let me know!**_
 Note: Parameters in Brackets `[]` are optional, Parameters in Chevrons `<>` are required!
 
 * [`/spectate [Player]`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectate-player)
-* [`/spectatecycle start <interval>`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatecycle-startstop-)
-* [`/spectatecycle stop [Player]`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatecycle-startstop-)
+* [`/spectatecycle start <interval>`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatecycle-start-)
+* [`/spectatecycle stop [Player]`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatecycle-stop-)
 * [`/spectatehere`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatehere)
 * [`/spectatelist`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatelist)
 * [`/spectatereload`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatereload)
