@@ -8,7 +8,8 @@ _**If anything is unclear please let me know!**_
 Note: Parameters in Brackets `[]` are optional, Parameters in Chevrons `<>` are required!
 
 * [`/spectate [Player]`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectate-player)
-* [`/spectatecycle <start|stop > <interval>`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatecycle-startstop-)
+* [`/spectatecycle start <interval>`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatecycle-startstop-)
+* [`/spectatecycle stop [Player]`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatecycle-startstop-)
 * [`/spectatehere`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatehere)
 * [`/spectatelist`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatelist)
 * [`/spectatereload`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatereload)
@@ -29,15 +30,20 @@ Note: Parameters in Brackets `[]` are optional, Parameters in Chevrons `<>` are 
   - [`spectator.commands.spectate`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Permissions#spectatorcommands)
   - [`spectator.commands.spectateothers`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Permissions#spectatorcommands)
 ---
-### /spectatecycle <start|stop> <interval>
+### /spectatecycle start <interval>
 **Description:**<br/>This command allows you to cycle through all players
 
 #### Parameters:
-  - `<start|stop>` » start a new or stop your current cycle
-  - `<interval>` » Only used for the `start` parameter, the interval to switch between players during cycle
+  - `<interval>` » The interval to switch between players during cycle
+
+### /spectatecycle stop [Player]
+**Description:**<br/>This command allows you to stop a running cycle
+
+#### Parameters:
+  - `[Player]` » The Player whose cycle should be stopped, else own cycle
 
 #### Aliases: 
-  - `/speccycle <start|stop> <interval>`
+  - `/speccycle`
 
 #### Permissions:
   - [`spectator.commands.spectatecycle`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Permissions#spectatorcommands)
