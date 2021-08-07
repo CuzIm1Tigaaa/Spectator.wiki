@@ -9,7 +9,7 @@ Note: Parameters in Brackets `[]` are optional, Parameters in Chevrons `<>` are 
 
 * [`/spectate [Player]`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectate-player)
 * [`/spectatecycle start <interval>`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatecycle-start-)
-* [`/spectatecycle stop [Player]`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatecycle-stop-)
+* [`/spectatecycle stop [Player]`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatecycle-stop-player)
 * [`/spectatehere`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatehere)
 * [`/spectatelist`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatelist)
 * [`/spectatereload`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatereload)
