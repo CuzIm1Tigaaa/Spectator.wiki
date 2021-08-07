@@ -30,7 +30,7 @@ Note: Parameters in Brackets `[]` are optional, Parameters in Chevrons `<>` are 
   - [`spectator.commands.spectate`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Permissions#spectatorcommands)
   - [`spectator.commands.spectateothers`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Permissions#spectatorcommands)
 ---
-### /spectatecycle start `<interval>`
+### /spectatecycle start <interval>
 **Description:**<br/>This command allows you to cycle through all players
 
 #### Parameters:
