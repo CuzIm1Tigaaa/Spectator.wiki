@@ -6,6 +6,7 @@ _**If anything is unclear, please let me know!**_
 ### config.yml
 
 #### The first value of the config is the version of the config. DO NOT CHANGE IT!
+#### Current Version: 3
 #### When I update the config, the plugin will make a backup of your config and create the new config.yml file. (There can only be one backup file, if there is another, it will be deleted!)
 
 #### The next section is the `Settings` Section, it contains **3** values:
@@ -48,6 +49,18 @@ TargetInventory
 - Default Value: true
 - Needed Permission: `---`
 - Description: Mirror the inventory contents of the spectator target
+
+#### The fourth section is called `Inventory` and also contains **2** values:
+
+OpenContainers
+- Default Value: true
+- Needed Permission: `spectator.utils.opencontainers`
+- Description: Opens containers, opened by a target for the spectating player(s)
+
+OpenEnderchest
+- Default Value: false
+- Needed Permission: `spectator.utils.openenderchest`
+- Description: Opens Enderchest, opened by a target for the spectating player(s)
 
 #### The last section, `Cycle` only contains **1** value:
 
