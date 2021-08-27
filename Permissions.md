@@ -51,7 +51,13 @@ _**If anything is unclear please let me know!**_
 **Description:**<br/>This permission grants access to **all** utility permissions of this plugin
 
 **Children:**
+- `spectator.utils.opencontainers`
+  - Allows a Player to see opened containers by other Players during spectating
+- `spectator.utils.openenderchest`
+  - Allows a Player to see opened enderchest by other Players during spectating
 - `spectator.utils.mirrorinventory`
   - Allows a Player to see the Inventory of other Players during spectating
+- `spectator.utils.mirroreffects`
+  - Allows a Player to see the Effects of other Players during spectating
 - `spectator.utils.hidetab`
   - Allows a Player to be hidden in the Spigot Tablist
