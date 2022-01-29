@@ -1,4 +1,4 @@
-* [Introduction](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Introduction)
+* [Introduction](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Home)
 * [Commands](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands)
 * [Permission](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Permissions)
 * [Configuration](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Configuration)
