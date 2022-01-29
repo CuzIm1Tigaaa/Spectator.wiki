@@ -28,6 +28,8 @@ _**If anything is unclear please let me know!**_
    - Allows a Player to use the [`/spec [Player]`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectate-player) Command
 - `spectator.commands.spectatecycle.default` 
    - Allows a Player to use the [`/speccycle`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatecycle-startstop-) Command
+- `spectator.commands.spectatecycle.stopOthers` 
+   - Allows a Player to use the [`/speccycle stop [Player]`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatecycle-startstop-) Command
 - `spectator.commands.spectatecycle.only` 
    - Allows a Player to use **only** the [`/speccycle`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatecycle-startstop-) Command, unless there are other permissions set
 - `spectator.commands.spectatehere` 
