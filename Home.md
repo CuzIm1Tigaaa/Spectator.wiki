@@ -3,7 +3,9 @@
 
 ### Spigot Thread >> [Here](def)<br/>Bugreports and Issues >> [Here](https://github.com/CuzIm1Tigaaa/Spectator/issues)
 
-#### [Commands](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands)
-#### [Permissions](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Permissions)
-#### [Files](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Configuration)
+---
+
+* [Commands](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands)
+* [Permissions](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Permissions)
+* [Files](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Configuration)
 
