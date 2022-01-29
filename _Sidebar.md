@@ -1,5 +1,5 @@
-Introduction
-Commands
-Permission
-Configuration File
-Messages File
+* [Introduction](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Introduction)
+* [Commands](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands)
+* [Permission](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Permission)
+* [Configuration File](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Config)
+* [Messages File](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Messages)
