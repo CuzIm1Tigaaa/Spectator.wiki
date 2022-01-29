@@ -2,5 +2,5 @@
 * [Commands](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands)
 * [Permission](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Permissions)
 * [Configuration](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Configuration)
- * [Configuration File](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Config)
+  * [Configuration File](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Config)
   * [Messages File](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Messages)
