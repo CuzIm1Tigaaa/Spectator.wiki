@@ -1,5 +1,5 @@
-## Introduction
-## Commands
-## Permission
-## Configuration File
-## Messages File
+Introduction
+Commands
+Permission
+Configuration File
+Messages File
