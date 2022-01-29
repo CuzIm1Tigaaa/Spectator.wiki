@@ -1,66 +1,70 @@
 # In progress...
 ## config.yml
 
-#### The first value of the config is the version of the config. DO NOT CHANGE IT!
-#### Current Version: 3
-#### When I update the config, the plugin will make a backup of your config and create the new config.yml file. (There can only be one backup file, if there is another, it will be deleted!)
+### ATM the config contains `10` adjustable settings. 
 
-#### The next section is the `Settings` Section, it contains **3** values:
+#### The first value `ConfigVersion` **MUST NOT** be changed! When there is an update for the config, the plugin will automatically creates a backup of your config and creates the new config.yml file. The current version is 4.
 
-NotifyOnUpdate
+---
+
+### 
+
+`NotifyOnUpdate`
 - Default Value: true
-- Needed Permission: `spectator.notify.update`
-- Description: Notify players on join, if an update is available
+- Required Permission: `spectator.notify.update`
+- Description: Notify players with following permission:
+<br/>
 
-HidePlayersInTab
+`HidePlayersInTab`
 - Default Value: true
-- Needed Permission: `spectator.utils.hidetab`
-- Description: Hide players who are in spectator mode in tab
+- Required Permission: `spectator.utils.hidetab`
+- Description: Hide spectators for player without following permission _spectator.bypass.tablist_
+<br/>
 
-KickCyclingPlayers
+`KickCyclingPlayers`
 - Default Value: false
-- Needed Permission: `---`
-- Description: If false, cycling players cannot be kicked
+- Required Permission: `---`
+- Description: Allows cycling players to be kicked
+<br/>
 
-#### Then there is the next section `Save`, this contains **2** values:
-
-PlayerLocation
+`PlayerLocation`
 - Default Value: true
-- Needed Permission: `---`
-- Description: Save the location where the player executed /spec
+- Required Permission: `---`
+- Description: Should the Location of a Player be saved when executing /spec?
+<br/>
 
-PlayerFlightMode
+`PlayerFlightMode`
 - Default Value: true
-- Needed Permission: `---`
-- Description: Save the flymode of the player - flying has to be enabled
+- Required Permission: `---`
+- Description: Should the FlightMode of a Player be saved when executing /spec?
+<br/>
 
-#### The next section is called `Mirror` and also contains **2** values:
-
-TargetEffects
+`TargetEffects`
 - Default Value: true
-- Needed Permission: `---`
-- Description: Mirror the effects, the spectator target has
+- Required Permission: `spectator.utils.mirroreffects`
+- Description: Should a Player get all effects his target currently has while spectating?
+<br/>
 
-TargetInventory
+`TargetInventory`
 - Default Value: true
-- Needed Permission: `---`
-- Description: Mirror the inventory contents of the spectator target
+- Needed Permission: `spectator.utils.mirrorinventory`
+- Description: Should a Player get all contents of his targets inventory while spectating?
+<br/>
 
-#### The fourth section is called `Inventory` and also contains **2** values:
-
-OpenContainers
+`OpenContainers`
 - Default Value: true
 - Needed Permission: `spectator.utils.opencontainers`
-- Description: Opens containers, opened by a target for the spectating player(s)
+- Description: Should containers opened by a player also be opened for a spectator? Available types of containers:
+  - BARREL; BLAST_FURNACE; BREWING_STAND; (TRAPPED-)CHEST; DISPENSER; DROPPER; FURNACE; HOPPER; SMOKER; SHULKER_BOX; LECTERN
+<br/>
 
-OpenEnderchest
+`OpenEnderchest`
 - Default Value: false
 - Needed Permission: `spectator.utils.openenderchest`
-- Description: Opens Enderchest, opened by a target for the spectating player(s)
+- Description: Should enderchests opened by a player also be opened for a spectator?
+<br/>
 
-#### The last section, `Cycle` only contains **1** value:
-
-PauseWhenNoPlayers
+`PauseWhenNoPlayers`
 - Default Value: false
 - Needed Permission: `---`
-- Description: The cycle will be stopped, if the value is false. Otherwise, the cycle will be paused, and it'll restart when there are players again
+- Description: Should the Cycle be paused, when there are no players online? Otherwise, Cycle will be stopped
