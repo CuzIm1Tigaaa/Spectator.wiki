@@ -1,7 +1,7 @@
 # In progress...
 ## config.yml
 
-### ATM the config contains `10` adjustable settings. 
+### ATM the config contains `11` adjustable settings. 
 
 #### The first value `ConfigVersion` **MUST NOT** be changed! When there is an update for the config, the plugin will automatically creates a backup of your config and creates the new config.yml file. The current version is 4.
 
