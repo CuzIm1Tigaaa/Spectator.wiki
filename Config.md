@@ -12,7 +12,7 @@
 `NotifyOnUpdate`
 - Default Value: true
 - Required Permission: `spectator.notify.update`
-- Description: Notify players with following permission:
+- Description: Notifies players when they join, if there is an update available
 <br/>
 
 `HidePlayersInTab`
@@ -24,47 +24,54 @@
 `KickCyclingPlayers`
 - Default Value: false
 - Required Permission: `---`
-- Description: Allows cycling players to be kicked
+- Description: Cycling players cannot be kicked by any other player
 <br/>
 
 `PlayerLocation`
 - Default Value: true
 - Required Permission: `---`
-- Description: Should the Location of a Player be saved when executing /spec?
+- Description: The players' location (where he executed /spec) will be saved
 <br/>
 
 `PlayerFlightMode`
 - Default Value: true
 - Required Permission: `---`
-- Description: Should the FlightMode of a Player be saved when executing /spec?
+- Description: The players' flight mode will be saved - Requires `allow-flight` to true in `server.properties`!
 <br/>
 
 `TargetEffects`
 - Default Value: true
 - Required Permission: `spectator.utils.mirroreffects`
-- Description: Should a Player get all effects his target currently has while spectating?
+- Description: Get all effects your spectator target currently has
 <br/>
 
 `TargetInventory`
 - Default Value: true
-- Needed Permission: `spectator.utils.mirrorinventory`
-- Description: Should a Player get all contents of his targets inventory while spectating?
+- Required Permission: `spectator.utils.mirrorinventory`
+- Description: Adds all inventory content of your spectator target in your inventory
 <br/>
 
 `OpenContainers`
 - Default Value: true
-- Needed Permission: `spectator.utils.opencontainers`
-- Description: Should containers opened by a player also be opened for a spectator? Available types of containers:
+- Required Permission: `spectator.utils.opencontainers`
+- Description: Allows spectators to see into containers their target opens. Only available for the following containers:
   - BARREL; BLAST_FURNACE; BREWING_STAND; (TRAPPED-)CHEST; DISPENSER; DROPPER; FURNACE; HOPPER; SMOKER; SHULKER_BOX; LECTERN
 <br/>
 
 `OpenEnderchest`
 - Default Value: false
-- Needed Permission: `spectator.utils.openenderchest`
-- Description: Should enderchests opened by a player also be opened for a spectator?
+- Required Permission: `spectator.utils.openenderchest`
+- Description: Allows spectators with the following permission to see into their target's enderchest
+  - Only when the target opens a physically enderchest!
 <br/>
 
 `PauseWhenNoPlayers`
 - Default Value: false
-- Needed Permission: `---`
-- Description: Should the Cycle be paused, when there are no players online? Otherwise, Cycle will be stopped
+- Required Permission: `---`
+- Description: The cycle gets paused if there are no longer any players online and will automatically restart
+<br/>
+
+`ShowBossBar`
+- Default Value: false
+- Required Permission: `---`
+- Description: Shows a bossbar to cycling players with the name of the current target
