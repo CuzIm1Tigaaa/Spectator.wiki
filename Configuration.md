@@ -3,5 +3,5 @@
 _**If anything is unclear, please let me know!**_
 ***
 
-* _**Config.yml**_ » [Config](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Config)
-* _**Messages.yml**_ » [Messages](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Messages)
+* _**config.yml**_ » [Config](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Config)
+* _**Message files**_ » [Messages](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Messages)
