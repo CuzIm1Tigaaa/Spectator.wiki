@@ -10,6 +10,7 @@ _**If anything is unclear please let me know!**_
   - [`spectator.commands.*`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Permissions#spectatorcommands)
   - [`spectator.bypass.*`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Permissions#spectatorbypass)
   - [`spectator.utils.*`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Permissions#spectatorutils)
+  - [`spectator.notify.update`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Permissions#spectatornotifyupdate)
 ---
 #### `spectator.commands.*`
 **Description:**<br/>This permission grants access to **all** commands of this plugin
@@ -26,16 +27,20 @@ _**If anything is unclear please let me know!**_
    - Allows a Player to use the [`/spec`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectate-player) Command
 - `spectator.commands.spectateothers` 
    - Allows a Player to use the [`/spec [Player]`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectate-player) Command
-- `spectator.commands.spectatecycle.default` 
-   - Allows a Player to use the [`/speccycle`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatecycle-startstop-) Command
-- `spectator.commands.spectatecycle.stopOthers` 
-   - Allows a Player to use the [`/speccycle stop [Player]`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatecycle-startstop-) Command
-- `spectator.commands.spectatecycle.only` 
-   - Allows a Player to use **only** the [`/speccycle`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatecycle-startstop-) Command, unless there are other permissions set
 - `spectator.commands.spectatehere` 
    - Allows a Player to use the [`/spechere`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatehere)
 - `spectator.commands.spectatelist` 
    - Allows a Player to use the [`/speclist`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatelist)
+- `spectator.commands.spectatecycle.*` 
+  - **Description**<br/>This permission grants access to following permissions
+  - **Children**
+    - `spectator.commands.spectatecycle.default` 
+      - Allows a Player to use the [`/speccycle`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatecycle-startstop-) Command
+    - `spectator.commands.spectatecycle.stopOthers` 
+      - Allows a Player to use the [`/speccycle stop [Player]`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatecycle-startstop-) Command
+    - `spectator.commands.spectatecycle.only` 
+      - Allows a Player to use **only** the [`/speccycle`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatecycle-startstop-) Command
+      - set this permission to false for a player/group, if you don't want it to affect these players/groups
 
 ---
 #### `spectator.bypass.*`
@@ -48,18 +53,23 @@ _**If anything is unclear please let me know!**_
   - Allows a Player not to get spectated by other spectators (Exception: next permission!)
 - `spectator.bypass.spectateall`
   - Allows a Player to spectate players with previous permission
+
 ---
 #### `spectator.utils.*`
 **Description:**<br/>This permission grants access to **all** utility permissions of this plugin
 
 **Children:**
-- `spectator.utils.opencontainers`
-  - Allows a Player to see opened containers by other Players during spectating
 - `spectator.utils.openenderchest`
   - Allows a Player to see opened enderchest by other Players during spectating
+- `spectator.utils.opencontainers`
+  - Allows a Player to see opened containers by other Players during spectating
 - `spectator.utils.mirrorinventory`
   - Allows a Player to see the Inventory of other Players during spectating
 - `spectator.utils.mirroreffects`
   - Allows a Player to see the Effects of other Players during spectating
 - `spectator.utils.hidetab`
   - Allows a Player to be hidden in the Spigot Tablist
+
+---
+#### `spectator.notify.update`
+**Description:**<br/>Permission to get an alert when an update is available
