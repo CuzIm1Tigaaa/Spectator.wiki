@@ -1,18 +1,25 @@
-# In progress...
 ## config.yml
 
-### ATM the config contains `11` adjustable settings. 
+### ATM the config contains `13` adjustable settings. 
 
-#### The first value `ConfigVersion` **MUST NOT** be changed! When there is an update for the config, the plugin will automatically creates a backup of your config and creates the new config.yml file. The current version is 4.
+#### The first value `ConfigVersion` **MUST NOT** be changed! When there is an update for the config, the plugin will automatically creates a backup of your config and creates the new config.yml file. The current version is 7.
 
 ---
 
-### 
+### Main Section: Settings
+#### The following config values are in the main section of the config file
 
 `NotifyOnUpdate`
 - Default Value: true
 - Required Permission: `spectator.notify.update`
 - Description: Notifies players when they join, if there is an update available
+<br/>
+
+`Language`
+- Default Value: en_US
+- Description: Select a language file. 
+  - The plugin provides to files by default: en_US, de_DE
+  - You can create own language file and send them to me of course :)
 <br/>
 
 `HidePlayersInTab`
@@ -27,6 +34,11 @@
 - Description: Cycling players cannot be kicked by any other player
 <br/>
 
+---
+
+### Sub-Section Save
+#### The following config values are located in the sub section 'Save'
+
 `PlayerLocation`
 - Default Value: true
 - Required Permission: `---`
@@ -38,6 +50,11 @@
 - Required Permission: `---`
 - Description: The players' flight mode will be saved - Requires `allow-flight` to true in `server.properties`!
 <br/>
+
+---
+
+### Sub-Section Mirror
+#### The following config values are located in the sub section 'Mirror'
 
 `TargetEffects`
 - Default Value: true
@@ -51,6 +68,11 @@
 - Description: Adds all inventory content of your spectator target in your inventory
 <br/>
 
+---
+
+### Sub-Section Inventory
+#### The following config values are located in the sub section 'Inventory'
+
 `OpenContainers`
 - Default Value: true
 - Required Permission: `spectator.utils.opencontainers`
@@ -61,17 +83,27 @@
 `OpenEnderchest`
 - Default Value: false
 - Required Permission: `spectator.utils.openenderchest`
-- Description: Allows spectators with the following permission to see into their target's enderchest
-  - Only when the target opens a physically enderchest!
+- Description: Allows spectators with the following permission to see into their target's enderchest. Only when the target opens a physically enderchest!
 <br/>
+
+---
+
+### Sub-Section Cycle
+#### The following config values are located in the sub section 'Cycle'
+
+`StartWhenNoPlayers`
+- Default Value: true
+- Required Permission: `---`
+- Description: Allows starting cycling even with no players online. Cycle will then work, when players are online! Might be useful when using the plugin as a "camera"
 
 `PauseWhenNoPlayers`
 - Default Value: false
 - Required Permission: `---`
-- Description: The cycle gets paused if there are no longer any players online and will automatically restart
+- Description: The cycle gets paused if there are no longer any players online and will automatically restart. Otherwise the cycle will simply be stopped
 <br/>
 
-`ShowBossBar`
-- Default Value: false
+`ShowCurrentTarget`
+- Default Value: BOSSBAR
+- Possible Values: BOSSBAR, ACTIONBAR, NONE
 - Required Permission: `---`
-- Description: Shows a bossbar to cycling players with the name of the current target
+- Description: Shows a message to cycling players with the name of the current target. Possible values are: "BOSSBAR", "ACTIONBAR", "NONE"
