@@ -1,10 +1,14 @@
-# In progress...
 ## Messages
 
-The Messages part contains almost every message the Plugin uses. There are variables using this format %VALUE%.<br/>**Changing them could lead to errors!**
+### Languages
+The language files contain almost every message the Plugin uses.
+<br>The plugin itself comes with two default language files: `en_EN` (default) and `de_DE`
+<br>If you want to select a language file, you can do so by changing the `Language` value in the [`config file`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Config)
+<br><br>You can also add own language files, if you want to. Please notice that there could be messages missing if the plugin gets an update.
+<br>If you want me to add a specific language file as plugin default, just send me the translated file and I'll add it!
 
-#### Example:     
-`OfflinePlayer: '&7%TARGET% &cis not Online!'`
-<br/>
-<br/>The `OfflinePlayer:` part is the path of the message - This message will be sent, when a player argument contains an invalid name. For example: `/spectate xyz`
-<br/>The `%TARGET%` is the variable which will be replaced by the name the sender of a command provided, in this case it would be xyz.
+---
+
+### Variables
+There are variables using this format %VALUE%.
+<br>**Changing them could lead to errors and weird messages!**
