@@ -104,6 +104,6 @@
 
 `ShowCurrentTarget`
 - Default Value: BOSSBAR
-- Possible Values: BOSSBAR, ACTIONBAR, NONE
+- Possible Values: BOSSBAR, ACTIONBAR, TITLE, SUBTITLE, NONE
 - Required Permission: `---`
 - Description: Shows a message to cycling players with the name of the current target. Possible values are: "BOSSBAR", "ACTIONBAR", "NONE"
