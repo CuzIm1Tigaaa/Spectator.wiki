@@ -8,7 +8,7 @@ _**If anything is unclear please let me know!**_
 Note: Parameters in Brackets `[]` are optional, Parameters in Chevrons `<>` are required!
 
 * [`/spectate [Player]`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectate-player)
-* [`/spectatecycle start <interval> [random|alphabetical]`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatecycle-start-interval)
+* [`/spectatecycle start <interval> [random|alphabetical]`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatecycle-start-interval-randomalphabetical)
 * [`/spectatecycle stop [Player]`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatecycle-stop-player)
 * [`/spectatehere`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatehere)
 * [`/spectatelist`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatelist)
