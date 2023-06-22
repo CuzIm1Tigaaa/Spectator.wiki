@@ -8,7 +8,7 @@ _**If anything is unclear please let me know!**_
 Note: Parameters in Brackets `[]` are optional, Parameters in Chevrons `<>` are required!
 
 * [`/spectate [Player]`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectate-player)
-* [`/spectatecycle start <interval>`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatecycle-start-interval)
+* [`/spectatecycle start <interval> [random|alphabetical]`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatecycle-start-interval)
 * [`/spectatecycle stop [Player]`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatecycle-stop-player)
 * [`/spectatehere`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatehere)
 * [`/spectatelist`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatelist)
@@ -30,11 +30,12 @@ Note: Parameters in Brackets `[]` are optional, Parameters in Chevrons `<>` are 
   - [`spectator.commands.spectate`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Permissions#spectatorcommands)
   - [`spectator.commands.spectateothers`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Permissions#spectatorcommands)
 ---
-### /spectatecycle start \<interval>
+### /spectatecycle start \<interval> [random|alphabetical]
 **Description:**<br/>This command allows you to cycle through all players
 
 #### Parameters:
   - `<interval>` » The interval to switch between players during cycle
+  - `[random|alphabetical]` » The order of the cycle, default is random 
 
 ### /spectatecycle stop [Player]
 **Description:**<br/>This command allows you to stop a running cycle
