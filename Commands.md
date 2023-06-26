@@ -36,7 +36,7 @@ Note: Parameters in Brackets `[]` are optional, Parameters in Chevrons `<>` are 
 #### Parameters:
   - `<interval>` » The interval to switch between players during cycle
   - `[random|alphabetical]` » The order of the cycle, default is random 
-
+---
 ### /spectatecycle stop [Player]
 **Description:**<br/>This command allows you to stop a running cycle
 
