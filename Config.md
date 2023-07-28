@@ -1,8 +1,8 @@
 ## config.yml
 
-### ATM the config contains `13` adjustable settings. 
+### ATM the config contains `14` adjustable settings. 
 
-#### The first value `ConfigVersion` **MUST NOT** be changed! When there is an update for the config, the plugin will automatically creates a backup of your config and creates the new config.yml file. The current version is 7.
+#### The first value `ConfigVersion` **MUST NOT** be changed! When there is an update for the config, the plugin will automatically creates a backup of your config and creates the new config.yml file. The current version is 8.
 
 ---
 
@@ -49,6 +49,12 @@
 - Default Value: true
 - Required Permission: `---`
 - Description: The players' flight mode will be saved - Requires `allow-flight` to true in `server.properties`!
+<br/>
+
+`PlayerData`
+- Default Value: true
+- Required Permission: `---`
+- Description: The players' remaining air and burning time are saved when joining spectator mode and applied back when leaving spectator mode
 <br/>
 
 ---
