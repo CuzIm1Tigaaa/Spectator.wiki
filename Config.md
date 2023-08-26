@@ -34,6 +34,13 @@
 - Description: Cycling players cannot be kicked by any other player
 <br/>
 
+`NotifyCurrentTarget`
+- Default Value: NONE
+- Possible Values: CHAT, ACTIONBAR, TITLE, SUBTITLE, NONE
+- Required Permission: `spectator.bypass.notify` to Bypass for certain players
+- Description: Shows a message to target players that they are being spectated
+<br/>
+
 ---
 
 ### Sub-Section Save
