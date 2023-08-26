@@ -53,6 +53,8 @@ _**If anything is unclear please let me know!**_
   - Allows a Player not to get spectated by other spectators (Exception: next permission!)
 - `spectator.bypass.spectateall`
   - Allows a Player to spectate players with previous permission
+- `spectator.bypass.notify`
+  - Allows a Player to not sent a notification to players
 
 ---
 #### `spectator.utils.*`
