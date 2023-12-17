@@ -9,6 +9,12 @@
 ### Main Section: Settings
 #### The following config values are in the main section of the config file
 
+`Debugging`
+- Default Value: false
+- Required Permission: `---`
+- Description: Prints some debug messages in the console, can be helpful for reporting a problem
+<br/>
+
 `NotifyOnUpdate`
 - Default Value: true
 - Required Permission: `spectator.notify.update`
