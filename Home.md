@@ -7,5 +7,5 @@
 
 * [Commands](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands)
 * [Permissions](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Permissions)
-* [Files](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Configuration)
-
+* [Configurations](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Configuration)
+* [Placeholders](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Placeholders)
