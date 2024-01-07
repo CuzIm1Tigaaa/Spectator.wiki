@@ -13,7 +13,7 @@ Note: Parameters in Brackets `[]` are optional, Parameters in Chevrons `<>` are 
 * [`/spectatehere`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatehere)
 * [`/spectatelist`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatelist)
 * [`/spectatereload`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectatereload)
-* [`/unspectate [Player] [true|false]`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#unspectate-player-truefalse)
+* [`/unspectate [Player|*] [true|false]`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#unspectate-player-truefalse)
 
 ***
 
@@ -80,12 +80,12 @@ Note: Parameters in Brackets `[]` are optional, Parameters in Chevrons `<>` are 
 #### Permissions:
   - [`spectator.commands.spectatereload`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Permissions#spectatorcommands)
 ---
-### /unspectate [Player] [true|false]
+### /unspectate [Player|*] [true|false]
 **Description:**<br/>This command lets specific/all spectators leave spectator-mode
 
 #### Parameters:
-  - `[Player]` » unspectate a specific player, if missing it's meant for all active spectators!
-  - `[true|false]` » When unspectating a specific player, you can decide if he should unspectate at his current or saved location
+  - `[Player|*]` » unspectate a specific player, if missing or * it's meant for all active spectators!
+  - `[true|false]` » When unspectating a player or all (with *), you can decide if he/they should unspectate at his/their current or saved location
 
 #### Aliases: 
   - `/unspec`
