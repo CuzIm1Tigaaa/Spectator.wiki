@@ -19,7 +19,9 @@ _**If anything is unclear please let me know!**_
 - `spectator.bypass.notify`
   - Allows a Player to not sent a notification to players
 - `spectator.bypass.spectated`
-  - Allows a Player not to get spectated by other spectators (Exception: next permission!)
+  - Allows a Player not to get spectated by other spectators (Exception: `spectator.bypass.spectateall`)
+- `spectator.bypass.unspectated`
+  - Allows a Player not to get unspectated by other players
 - `spectator.bypass.spectateall`
   - Allows a Player to spectate players with previous permission
 - `spectator.bypass.tablist`
@@ -39,6 +41,8 @@ _**If anything is unclear please let me know!**_
       - Allows a Player to use the [`/unspec`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#unspectate) Command
 - `spectator.commands.spectate` 
    - Allows a Player to use the [`/spec`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectate-player) Command
+- `spectator.commands.spectatechangeothers` 
+   - Allows a Player to use the [`/spec`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Commands#spectate-player-target) Command
 - `spectator.commands.spectatecycle.*` 
   - **Description**<br/>This permission grants access to following permissions
   - **Children**
