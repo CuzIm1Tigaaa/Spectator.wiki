@@ -17,11 +17,12 @@ Note: Parameters in Brackets `[]` are optional, Parameters in Chevrons `<>` are 
 
 ***
 
-### /spectate [Player]
+### /spectate [Player] [Target]
 **Description:**<br/>This command allows you to enter or leave spectator mode.
 
 #### Parameters: 
   - `[Player]` » spectate a specific player and join his view
+  - `[Target]` » let a player (first Argument) spectate another player
 
 #### Aliases: 
   - `/spec [Player]`
