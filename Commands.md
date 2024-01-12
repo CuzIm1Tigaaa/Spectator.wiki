@@ -17,12 +17,11 @@ Note: Parameters in Brackets `[]` are optional, Parameters in Chevrons `<>` are 
 
 ***
 
-### /spectate [Player] [Target]
+### /spectate [Player]
 **Description:**<br/>This command allows you to enter or leave spectator mode.
 
 #### Parameters: 
   - `[Player]` » spectate a specific player and join his view
-  - `[Target]` » let a player (first Argument) spectate another player
 
 #### Aliases: 
   - `/spec [Player]`
@@ -30,6 +29,7 @@ Note: Parameters in Brackets `[]` are optional, Parameters in Chevrons `<>` are 
 #### Permissions:
   - [`spectator.commands.spectate`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Permissions#spectatorcommands)
   - [`spectator.commands.spectateothers`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Permissions#spectatorcommands)
+  - [`spectator.commands.spectatechangeothers`](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Permissions#spectatorcommands)
 ---
 ### /spectatecycle start \<interval> [random|alphabetical]
 **Description:**<br/>This command allows you to cycle through all players
