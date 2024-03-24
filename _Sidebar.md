@@ -5,3 +5,4 @@
   * [Config.yml](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Config)
   * [Messages.yml](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Messages)
 * [Placeholders](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Placeholders)
+* [Multiverse](https://github.com/CuzIm1Tigaaa/Spectator/wiki/Multiverse)
