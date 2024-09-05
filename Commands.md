@@ -22,6 +22,9 @@ Note: Parameters in Brackets `[]` are optional, Parameters in Chevrons `<>` are 
 
 #### Parameters: 
   - `[Player]` » spectate a specific player and join his view
+  - This can now also be `-armorstand` - **ONLY WORKING IN SPECTATOR MODE**
+    - Armorstands next to the player will be hidden
+    - Requires config to be correct + permissions
 
 #### Aliases: 
   - `/spec [Player]`
